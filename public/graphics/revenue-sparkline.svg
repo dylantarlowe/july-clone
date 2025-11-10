@@ -1,0 +1,27 @@
+<svg width="400" height="160" viewBox="0 0 400 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="revenue-gradient" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="rgba(14,165,233,0.55)" />
+      <stop offset="60%" stop-color="rgba(56,189,248,0.28)" />
+      <stop offset="100%" stop-color="rgba(186,230,253,0)" />
+    </linearGradient>
+    <clipPath id="chart-clip">
+      <rect x="0" y="0" width="400" height="160" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#chart-clip)">
+    <path
+      d="M0 128 C26 124 48 118 74 108 C98 98 118 116 144 102 C168 90 192 110 216 80 C232 68 256 74 280 62 C298 54 310 70 332 54 C348 44 360 58 380 40 C392 30 400 20 400 20 L400 160 L0 160 Z"
+      fill="url(#revenue-gradient)"
+    />
+    <path
+      d="M0 128 C26 124 48 118 74 108 C98 98 118 116 144 102 C168 90 192 110 216 80 C232 68 256 74 280 62 C298 54 310 70 332 54 C348 44 360 58 380 40 C392 30 400 20 400 20"
+      fill="none"
+      stroke="#0EA5E9"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>
+
